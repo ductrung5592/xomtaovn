@@ -19,16 +19,16 @@
         "notes": ""
       },
       {
-        "id": "p497",
+        "id": "p673",
         "storageGb": 128,
-        "color": "Đen",
-        "batteryHealth": 83,
+        "color": "Xanh dương",
+        "batteryHealth": 81,
         "cosmeticCondition": "98.5%",
-        "price": 10700000,
+        "price": 10500000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -123,19 +123,6 @@
         "notes": ""
       },
       {
-        "id": "p010",
-        "storageGb": 128,
-        "color": "Xanh dương",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99KENG",
-        "price": 13200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-09-18",
-        "notes": ""
-      },
-      {
         "id": "p493",
         "storageGb": 256,
         "color": "Trắng",
@@ -225,19 +212,6 @@
         "addedAt": "2026-10-29",
         "updatedAt": "2026-10-29",
         "notes": ""
-      },
-      {
-        "id": "p411",
-        "storageGb": 512,
-        "color": "Trắng",
-        "batteryHealth": 82,
-        "cosmeticCondition": "99%",
-        "price": 15200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
       }
     ]
   },
@@ -248,120 +222,16 @@
     "image": "/images/models/iphone-16-pro-max.png",
     "variants": [
       {
-        "id": "p595",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 87,
-        "cosmeticCondition": "99%",
-        "price": 21300000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p597",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 100,
-        "cosmeticCondition": "98.5%",
-        "price": 24500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
         "id": "p598",
         "storageGb": 256,
         "color": "Titan Sa Mạc",
         "batteryHealth": 89,
-        "cosmeticCondition": "99%",
-        "price": 24500000,
+        "cosmeticCondition": "98.5%",
+        "price": 23500000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p540",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 90,
-        "cosmeticCondition": "99%",
-        "price": 24800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
-        "id": "p578",
-        "storageGb": 256,
-        "color": "Titan Tự Nhiên",
-        "batteryHealth": 86,
-        "cosmeticCondition": "KENG",
-        "price": 24800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
-        "id": "p109",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 93,
-        "cosmeticCondition": "99%",
-        "price": 25000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p545",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 92,
-        "cosmeticCondition": "99%",
-        "price": 25200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p469",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 92,
-        "cosmeticCondition": "99%",
-        "price": 25200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p542",
-        "storageGb": 256,
-        "color": "Titan Sa Mạc",
-        "batteryHealth": 94,
-        "cosmeticCondition": "99%",
-        "price": 25200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-12-03",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -378,16 +248,29 @@
         "notes": ""
       },
       {
-        "id": "p527",
+        "id": "p545",
         "storageGb": 256,
-        "color": "Titan Tự Nhiên",
+        "color": "Titan Sa Mạc",
         "batteryHealth": 92,
-        "cosmeticCondition": "KENG",
-        "price": 25700000,
+        "cosmeticCondition": "99%",
+        "price": 26300000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "addedAt": "2026-11-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p663",
+        "storageGb": 256,
+        "color": "Titan Tự Nhiên",
+        "batteryHealth": 90,
+        "cosmeticCondition": "KENG",
+        "price": 26500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -404,16 +287,81 @@
         "notes": ""
       },
       {
-        "id": "p596",
-        "storageGb": 256,
+        "id": "p662",
+        "storageGb": 512,
         "color": "Titan Sa Mạc",
-        "batteryHealth": 90,
-        "cosmeticCondition": "KENG",
-        "price": 27000000,
+        "batteryHealth": 86,
+        "cosmeticCondition": "99%",
+        "price": 26500000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p658",
+        "storageGb": 512,
+        "color": "Titan Sa Mạc",
+        "batteryHealth": 87,
+        "cosmeticCondition": "99%",
+        "price": 26600000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p657",
+        "storageGb": 512,
+        "color": "Titan Sa Mạc",
+        "batteryHealth": 89,
+        "cosmeticCondition": "98%",
+        "price": 26800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p659",
+        "storageGb": 512,
+        "color": "Titan Sa Mạc",
+        "batteryHealth": 88,
+        "cosmeticCondition": "99%",
+        "price": 26800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p660",
+        "storageGb": 512,
+        "color": "Titan Sa Mạc",
+        "batteryHealth": 88,
+        "cosmeticCondition": "99%",
+        "price": 26800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p661",
+        "storageGb": 512,
+        "color": "Titan Trắng",
+        "batteryHealth": 89,
+        "cosmeticCondition": "99%",
+        "price": 27300000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -450,19 +398,6 @@
     "slug": "iphone-15-plus",
     "image": "/images/models/iphone-15-plus.png",
     "variants": [
-      {
-        "id": "p370",
-        "storageGb": 128,
-        "color": "Đen",
-        "batteryHealth": 100,
-        "cosmeticCondition": "98%",
-        "price": 13700000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
-      },
       {
         "id": "p371",
         "storageGb": 128,
@@ -539,19 +474,6 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-09-18",
         "updatedAt": "2026-09-18",
-        "notes": ""
-      },
-      {
-        "id": "p376",
-        "storageGb": 128,
-        "color": "Hồng",
-        "batteryHealth": 100,
-        "cosmeticCondition": "98.5%",
-        "price": 14600000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
         "notes": ""
       },
       {
@@ -633,45 +555,6 @@
         "notes": ""
       },
       {
-        "id": "p374",
-        "storageGb": 128,
-        "color": "Hồng",
-        "batteryHealth": 89,
-        "cosmeticCondition": "99KENG",
-        "price": 15500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
-      },
-      {
-        "id": "p481",
-        "storageGb": 256,
-        "color": "Hồng",
-        "batteryHealth": 78,
-        "cosmeticCondition": "98.5%",
-        "price": 15200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
-        "id": "p484",
-        "storageGb": 256,
-        "color": "Hồng",
-        "batteryHealth": 80,
-        "cosmeticCondition": "98.5%",
-        "price": 15400000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
         "id": "p482",
         "storageGb": 256,
         "color": "Xanh lá",
@@ -696,19 +579,6 @@
         "addedAt": "2026-09-18",
         "updatedAt": "2026-09-18",
         "notes": ""
-      },
-      {
-        "id": "p480",
-        "storageGb": 256,
-        "color": "Hồng",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99%",
-        "price": 16300000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
       }
     ]
   },
@@ -719,42 +589,16 @@
     "image": "/images/models/iphone-14-pro-max.png",
     "variants": [
       {
-        "id": "p636",
+        "id": "p672",
         "storageGb": 128,
         "color": "Tím Đậm",
-        "batteryHealth": 88,
+        "batteryHealth": 90,
         "cosmeticCondition": "98%",
-        "price": 13900000,
+        "price": 13500000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p641",
-        "storageGb": 128,
-        "color": "Đen",
-        "batteryHealth": 79,
-        "cosmeticCondition": "98.5%",
-        "price": 14000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p642",
-        "storageGb": 128,
-        "color": "Đen",
-        "batteryHealth": 82,
-        "cosmeticCondition": "98.5%",
-        "price": 14300000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -764,19 +608,6 @@
         "batteryHealth": 84,
         "cosmeticCondition": "98.5%",
         "price": 14500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p638",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 85,
-        "cosmeticCondition": "98.5%",
-        "price": 14600000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
@@ -849,32 +680,6 @@
         "notes": ""
       },
       {
-        "id": "p640",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 91,
-        "cosmeticCondition": "98.5%",
-        "price": 15400000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p632",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 92,
-        "cosmeticCondition": "98.5%",
-        "price": 15500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
         "id": "p634",
         "storageGb": 128,
         "color": "Tím Đậm",
@@ -898,6 +703,19 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
         "updatedAt": "2026-12-03",
+        "notes": ""
+      },
+      {
+        "id": "p671",
+        "storageGb": 128,
+        "color": "Tím Đậm",
+        "batteryHealth": 100,
+        "cosmeticCondition": "98.5%",
+        "price": 16000000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -946,19 +764,6 @@
         "batteryHealth": 80,
         "cosmeticCondition": "99%",
         "price": 16500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p635",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 96,
-        "cosmeticCondition": "99%",
-        "price": 16700000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
@@ -1148,32 +953,6 @@
         "notes": ""
       },
       {
-        "id": "p623",
-        "storageGb": 128,
-        "color": "Vàng",
-        "batteryHealth": 100,
-        "cosmeticCondition": "KENG",
-        "price": 18500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p589",
-        "storageGb": 256,
-        "color": "Đen",
-        "batteryHealth": 79,
-        "cosmeticCondition": "98%",
-        "price": 14800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
         "id": "p619",
         "storageGb": 256,
         "color": "Tím Đậm",
@@ -1291,32 +1070,6 @@
         "notes": ""
       },
       {
-        "id": "p587",
-        "storageGb": 256,
-        "color": "Đen",
-        "batteryHealth": 82,
-        "cosmeticCondition": "98.5%",
-        "price": 16100000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
-        "id": "p489",
-        "storageGb": 256,
-        "color": "Tím Đậm",
-        "batteryHealth": 79,
-        "cosmeticCondition": "98.5%",
-        "price": 16200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
         "id": "p558",
         "storageGb": 256,
         "color": "Đen",
@@ -1331,19 +1084,6 @@
       },
       {
         "id": "p559",
-        "storageGb": 256,
-        "color": "Tím Đậm",
-        "batteryHealth": 86,
-        "cosmeticCondition": "99%",
-        "price": 17100000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
-        "id": "p560",
         "storageGb": 256,
         "color": "Tím Đậm",
         "batteryHealth": 86,
@@ -1434,19 +1174,6 @@
         "notes": ""
       },
       {
-        "id": "p553",
-        "storageGb": 256,
-        "color": "Đen",
-        "batteryHealth": 94,
-        "cosmeticCondition": "99KENG",
-        "price": 18500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
         "id": "p624",
         "storageGb": 256,
         "color": "Vàng",
@@ -1457,19 +1184,6 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
         "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p581",
-        "storageGb": 256,
-        "color": "Tím Đậm",
-        "batteryHealth": 100,
-        "cosmeticCondition": "KENG",
-        "price": 18800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
         "notes": ""
       },
       {
@@ -1499,58 +1213,6 @@
         "notes": ""
       },
       {
-        "id": "p400",
-        "storageGb": 512,
-        "color": "Tím Đậm",
-        "batteryHealth": 80,
-        "cosmeticCondition": "98.5%",
-        "price": 16400000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
-      },
-      {
-        "id": "p233",
-        "storageGb": 512,
-        "color": "Tím Đậm",
-        "batteryHealth": 83,
-        "cosmeticCondition": "99%",
-        "price": 17400000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-10-05",
-        "notes": ""
-      },
-      {
-        "id": "p398",
-        "storageGb": 512,
-        "color": "Tím Đậm",
-        "batteryHealth": 87,
-        "cosmeticCondition": "99%",
-        "price": 17800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
-      },
-      {
-        "id": "p380",
-        "storageGb": 512,
-        "color": "Bạc",
-        "batteryHealth": 79,
-        "cosmeticCondition": "99%",
-        "price": 18000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
-        "updatedAt": "2026-10-29",
-        "notes": ""
-      },
-      {
         "id": "p190",
         "storageGb": 512,
         "color": "Vàng",
@@ -1561,19 +1223,6 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-10-05",
         "updatedAt": "2026-10-05",
-        "notes": ""
-      },
-      {
-        "id": "p348",
-        "storageGb": 512,
-        "color": "Tím Đậm",
-        "batteryHealth": 88,
-        "cosmeticCondition": "99KENG",
-        "price": 18500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-20",
-        "updatedAt": "2026-10-20",
         "notes": ""
       },
       {
@@ -1642,19 +1291,6 @@
         "notes": ""
       },
       {
-        "id": "p488",
-        "storageGb": 1024,
-        "color": "Đen",
-        "batteryHealth": 82,
-        "cosmeticCondition": "98.5%",
-        "price": 18900000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
         "id": "p616",
         "storageGb": 1024,
         "color": "Bạc",
@@ -1688,19 +1324,6 @@
     "slug": "iphone-15-pro",
     "image": "/images/models/iphone-15-pro.png",
     "variants": [
-      {
-        "id": "p547",
-        "storageGb": 128,
-        "color": "Titan Đen",
-        "batteryHealth": 82,
-        "cosmeticCondition": "99%",
-        "price": 16200000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
       {
         "id": "p030",
         "storageGb": 128,
@@ -1767,19 +1390,6 @@
         "notes": ""
       },
       {
-        "id": "p215",
-        "storageGb": 256,
-        "color": "Titan Tự Nhiên",
-        "batteryHealth": 83,
-        "cosmeticCondition": "99%",
-        "price": 18600000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
         "id": "p302",
         "storageGb": 256,
         "color": "Titan Tự Nhiên",
@@ -1800,6 +1410,45 @@
     "slug": "iphone-12",
     "image": "/images/models/iphone-12.png",
     "variants": [
+      {
+        "id": "p683",
+        "storageGb": 64,
+        "color": "Tím",
+        "batteryHealth": 84,
+        "cosmeticCondition": "99KENG",
+        "price": 6900000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p685",
+        "storageGb": 128,
+        "color": "Tím",
+        "batteryHealth": 79,
+        "cosmeticCondition": "99%",
+        "price": 7200000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p684",
+        "storageGb": 128,
+        "color": "Trắng",
+        "batteryHealth": 83,
+        "cosmeticCondition": "99%",
+        "price": 7500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
       {
         "id": "p508",
         "storageGb": 256,
@@ -1908,32 +1557,6 @@
     "image": "/images/models/iphone-13.png",
     "variants": [
       {
-        "id": "p574",
-        "storageGb": 128,
-        "color": "Hồng",
-        "batteryHealth": 89,
-        "cosmeticCondition": "99%",
-        "price": 8700000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
-        "id": "p590",
-        "storageGb": 128,
-        "color": "Xanh dương",
-        "batteryHealth": 78,
-        "cosmeticCondition": "98.5%",
-        "price": 8800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
         "id": "p591",
         "storageGb": 128,
         "color": "Đen",
@@ -1983,6 +1606,19 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-09-18",
         "updatedAt": "2026-09-18",
+        "notes": ""
+      },
+      {
+        "id": "p675",
+        "storageGb": 128,
+        "color": "Hồng",
+        "batteryHealth": 90,
+        "cosmeticCondition": "98.5%",
+        "price": 9500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -2058,6 +1694,32 @@
     "slug": "iphone-11-pro-max",
     "image": "/images/models/iphone-11-pro-max.png",
     "variants": [
+      {
+        "id": "p682",
+        "storageGb": 64,
+        "color": "Vàng",
+        "batteryHealth": 79,
+        "cosmeticCondition": "99%",
+        "price": 7000000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p681",
+        "storageGb": 64,
+        "color": "Xanh Rêu",
+        "batteryHealth": 93,
+        "cosmeticCondition": "KENG",
+        "price": 7800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
       {
         "id": "p651",
         "storageGb": 256,
@@ -2327,19 +1989,6 @@
         "notes": ""
       },
       {
-        "id": "p259",
-        "storageGb": 128,
-        "color": "Đen",
-        "batteryHealth": 89,
-        "cosmeticCondition": "98%",
-        "price": 13600000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-10-05",
-        "notes": ""
-      },
-      {
         "id": "p255",
         "storageGb": 128,
         "color": "Tím Đậm",
@@ -2363,19 +2012,6 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-10-05",
         "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
-        "id": "p354",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 87,
-        "cosmeticCondition": "98.5%",
-        "price": 13800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-20",
-        "updatedAt": "2026-10-20",
         "notes": ""
       },
       {
@@ -2411,19 +2047,6 @@
         "batteryHealth": 94,
         "cosmeticCondition": "99KENG",
         "price": 15000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-09-18",
-        "notes": ""
-      },
-      {
-        "id": "p065",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 94,
-        "cosmeticCondition": "99KENG",
-        "price": 15200000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-09-18",
@@ -2509,19 +2132,6 @@
         "notes": ""
       },
       {
-        "id": "p353",
-        "storageGb": 128,
-        "color": "Tím Đậm",
-        "batteryHealth": 100,
-        "cosmeticCondition": "KENG",
-        "price": 16000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-20",
-        "updatedAt": "2026-10-20",
-        "notes": ""
-      },
-      {
         "id": "p317",
         "storageGb": 128,
         "color": "Vàng",
@@ -2532,19 +2142,6 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-10-14",
         "updatedAt": "2026-10-14",
-        "notes": ""
-      },
-      {
-        "id": "p248",
-        "storageGb": 256,
-        "color": "Đen",
-        "batteryHealth": 83,
-        "cosmeticCondition": "98.5%",
-        "price": 15000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-10-05",
         "notes": ""
       },
       {
@@ -2587,19 +2184,6 @@
         "notes": ""
       },
       {
-        "id": "p151",
-        "storageGb": 512,
-        "color": "Vàng",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99%",
-        "price": 15900000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-09-18",
-        "notes": ""
-      },
-      {
         "id": "p149",
         "storageGb": 512,
         "color": "Vàng",
@@ -2634,90 +2218,12 @@
     "image": "/images/models/iphone-17-pro.png",
     "variants": [
       {
-        "id": "p572",
-        "storageGb": 256,
-        "color": "Bạc",
-        "batteryHealth": 90,
-        "cosmeticCondition": "98.5%",
-        "price": 27000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
-        "id": "p593",
-        "storageGb": 256,
-        "color": "Bạc",
-        "batteryHealth": 93,
-        "cosmeticCondition": "99%",
-        "price": 27900000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p061",
-        "storageGb": 256,
-        "color": "Cam Vũ Trụ",
-        "batteryHealth": 99,
-        "cosmeticCondition": "99KENG",
-        "price": 28500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-11-19",
-        "notes": "Bảo hành đến 01/2027"
-      },
-      {
-        "id": "p575",
-        "storageGb": 256,
-        "color": "Bạc",
-        "batteryHealth": 92,
-        "cosmeticCondition": "KENG",
-        "price": 28500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
-        "id": "p576",
-        "storageGb": 256,
-        "color": "Bạc",
-        "batteryHealth": 93,
-        "cosmeticCondition": "KENG",
-        "price": 28600000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-23",
-        "updatedAt": "2026-11-23",
-        "notes": ""
-      },
-      {
         "id": "p465",
         "storageGb": 512,
         "color": "Bạc",
         "batteryHealth": 93,
         "cosmeticCondition": "98.5%",
         "price": 30000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
-        "id": "p466",
-        "storageGb": 512,
-        "color": "Bạc",
-        "batteryHealth": 100,
-        "cosmeticCondition": "KENG",
-        "price": 32500000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-11-14",
@@ -2733,16 +2239,42 @@
     "image": "/images/models/iphone-17-pro-max.png",
     "variants": [
       {
+        "id": "p654",
+        "storageGb": 256,
+        "color": "Xanh Đậm",
+        "batteryHealth": 92,
+        "cosmeticCondition": "98.5%",
+        "price": 28300000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
         "id": "p592",
         "storageGb": 256,
         "color": "Cam Vũ Trụ",
         "batteryHealth": 100,
         "cosmeticCondition": "98%",
-        "price": 28800000,
+        "price": 28500000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p656",
+        "storageGb": 256,
+        "color": "Xanh Đậm",
+        "batteryHealth": 98,
+        "cosmeticCondition": "98.5%",
+        "price": 29500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -2794,19 +2326,6 @@
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
-        "id": "p403",
-        "storageGb": 256,
-        "color": "Xanh Đậm",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99%",
-        "price": 30700000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-29",
         "updatedAt": "2026-11-14",
         "notes": ""
       },
@@ -2863,6 +2382,19 @@
         "notes": ""
       },
       {
+        "id": "p653",
+        "storageGb": 256,
+        "color": "Bạc",
+        "batteryHealth": 93,
+        "cosmeticCondition": "99%",
+        "price": 31200000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
         "id": "p283",
         "storageGb": 256,
         "color": "Cam Vũ Trụ",
@@ -2902,29 +2434,29 @@
         "notes": ""
       },
       {
-        "id": "p436",
-        "storageGb": 512,
+        "id": "p655",
+        "storageGb": 256,
         "color": "Xanh Đậm",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99%",
-        "price": 31500000,
+        "batteryHealth": 99,
+        "cosmeticCondition": "KENG",
+        "price": 33000000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
-        "id": "p439",
+        "id": "p436",
         "storageGb": 512,
-        "color": "Cam Vũ Trụ",
+        "color": "Xanh Đậm",
         "batteryHealth": 100,
         "cosmeticCondition": "98%",
         "price": 31500000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -3019,19 +2551,6 @@
         "notes": ""
       },
       {
-        "id": "p536",
-        "storageGb": 512,
-        "color": "Bạc",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99KENG",
-        "price": 37900000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
-      {
         "id": "p286",
         "storageGb": 1024,
         "color": "Cam Vũ Trụ",
@@ -3079,19 +2598,6 @@
     "image": "/images/models/iphone-15-pro-max.png",
     "variants": [
       {
-        "id": "p614",
-        "storageGb": 256,
-        "color": "Titan Xanh",
-        "batteryHealth": 83,
-        "cosmeticCondition": "98%",
-        "price": 17500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
         "id": "p613",
         "storageGb": 256,
         "color": "Titan Xanh",
@@ -3105,55 +2611,55 @@
         "notes": ""
       },
       {
-        "id": "p609",
+        "id": "p670",
         "storageGb": 256,
-        "color": "Titan Trắng",
-        "batteryHealth": 83,
+        "color": "Titan Đen",
+        "batteryHealth": 84,
         "cosmeticCondition": "98.5%",
-        "price": 19800000,
+        "price": 18400000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p612",
-        "storageGb": 256,
-        "color": "Titan Tự Nhiên",
-        "batteryHealth": 82,
-        "cosmeticCondition": "98.5%",
-        "price": 19800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
         "id": "p478",
         "storageGb": 256,
-        "color": "Titan Xanh",
+        "color": "Titan Tự Nhiên",
         "batteryHealth": 87,
         "cosmeticCondition": "99%",
         "price": 20200000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
-        "id": "p345",
+        "id": "p666",
         "storageGb": 256,
         "color": "Titan Tự Nhiên",
-        "batteryHealth": 88,
+        "batteryHealth": 87,
         "cosmeticCondition": "99%",
-        "price": 20800000,
+        "price": 20200000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-10-20",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p669",
+        "storageGb": 256,
+        "color": "Titan Trắng",
+        "batteryHealth": 86,
+        "cosmeticCondition": "99%",
+        "price": 20200000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -3162,37 +2668,89 @@
         "color": "Titan Trắng",
         "batteryHealth": 86,
         "cosmeticCondition": "99%",
-        "price": 20800000,
+        "price": 20400000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
-        "id": "p610",
-        "storageGb": 256,
-        "color": "Titan Trắng",
-        "batteryHealth": 89,
-        "cosmeticCondition": "99%",
-        "price": 20800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p611",
+        "id": "p668",
         "storageGb": 256,
         "color": "Titan Tự Nhiên",
-        "batteryHealth": 86,
-        "cosmeticCondition": "99KENG",
-        "price": 21300000,
+        "batteryHealth": 94,
+        "cosmeticCondition": "99%",
+        "price": 20900000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p665",
+        "storageGb": 256,
+        "color": "Titan Tự Nhiên",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 21500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p667",
+        "storageGb": 256,
+        "color": "Titan Tự Nhiên",
+        "batteryHealth": 100,
+        "cosmeticCondition": "KENG",
+        "price": 22800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p702",
+        "storageGb": 512,
+        "color": "Titan Xanh",
+        "batteryHealth": 82,
+        "cosmeticCondition": "98.5%",
+        "price": 19400000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p703",
+        "storageGb": 512,
+        "color": "Titan Xanh",
+        "batteryHealth": 89,
+        "cosmeticCondition": "98.5%",
+        "price": 19700000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p704",
+        "storageGb": 512,
+        "color": "Titan Đen",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 20300000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -3261,32 +2819,6 @@
         "notes": ""
       },
       {
-        "id": "p601",
-        "storageGb": 512,
-        "color": "Titan Trắng",
-        "batteryHealth": 85,
-        "cosmeticCondition": "99%",
-        "price": 21500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p602",
-        "storageGb": 512,
-        "color": "Titan Trắng",
-        "batteryHealth": 85,
-        "cosmeticCondition": "99%",
-        "price": 21500000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
         "id": "p603",
         "storageGb": 512,
         "color": "Titan Trắng",
@@ -3302,27 +2834,14 @@
       {
         "id": "p606",
         "storageGb": 512,
-        "color": "Titan Tự Nhiên",
-        "batteryHealth": 88,
+        "color": "Titan Trắng",
+        "batteryHealth": 100,
         "cosmeticCondition": "KENG",
         "price": 22200000,
         "currency": "VND",
         "stockStatus": "in_stock",
         "addedAt": "2026-12-03",
-        "updatedAt": "2026-12-03",
-        "notes": ""
-      },
-      {
-        "id": "p479",
-        "storageGb": 512,
-        "color": "Titan Tự Nhiên",
-        "batteryHealth": 91,
-        "cosmeticCondition": "KENG",
-        "price": 22600000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "updatedAt": "2026-12-19",
         "notes": ""
       }
     ]
@@ -3333,19 +2852,6 @@
     "slug": "iphone-16-plus",
     "image": "/images/models/iphone-16-plus.png",
     "variants": [
-      {
-        "id": "p113",
-        "storageGb": 128,
-        "color": "Hồng",
-        "batteryHealth": 91,
-        "cosmeticCondition": "99%",
-        "price": 18800000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-09-18",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
       {
         "id": "p116",
         "storageGb": 256,
@@ -3367,6 +2873,19 @@
     "slug": "iphone-16",
     "image": "/images/models/iphone-16.png",
     "variants": [
+      {
+        "id": "p664",
+        "storageGb": 128,
+        "color": "Xanh Ultramarine",
+        "batteryHealth": 87,
+        "cosmeticCondition": "99%",
+        "price": 16500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
       {
         "id": "p118",
         "storageGb": 128,
@@ -3454,19 +2973,6 @@
         "notes": ""
       },
       {
-        "id": "p335",
-        "storageGb": 256,
-        "color": "Đen",
-        "batteryHealth": 95,
-        "cosmeticCondition": "KENG",
-        "price": 21000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-20",
-        "updatedAt": "2026-11-14",
-        "notes": ""
-      },
-      {
         "id": "p140",
         "storageGb": 256,
         "color": "Trắng",
@@ -3500,19 +3006,6 @@
     "slug": "iphone-12-pro-max",
     "image": "/images/models/iphone-12-pro-max.png",
     "variants": [
-      {
-        "id": "p562",
-        "storageGb": 128,
-        "color": "Xanh dương",
-        "batteryHealth": 78,
-        "cosmeticCondition": "98%",
-        "price": 10000000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-11-19",
-        "updatedAt": "2026-11-19",
-        "notes": ""
-      },
       {
         "id": "p145",
         "storageGb": 128,
@@ -3592,19 +3085,6 @@
         "notes": ""
       },
       {
-        "id": "p264",
-        "storageGb": 128,
-        "color": "Vàng",
-        "batteryHealth": 100,
-        "cosmeticCondition": "99%",
-        "price": 11400000,
-        "currency": "VND",
-        "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-10-05",
-        "notes": ""
-      },
-      {
         "id": "p144",
         "storageGb": 128,
         "color": "Xanh dương",
@@ -3631,16 +3111,16 @@
         "notes": ""
       },
       {
-        "id": "p270",
+        "id": "p680",
         "storageGb": 128,
         "color": "Xám",
-        "batteryHealth": 94,
-        "cosmeticCondition": "KENG",
-        "price": 12200000,
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 11800000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-10-05",
-        "updatedAt": "2026-10-05",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       },
       {
@@ -3693,6 +3173,58 @@
         "stockStatus": "in_stock",
         "addedAt": "2026-10-20",
         "updatedAt": "2026-10-20",
+        "notes": ""
+      },
+      {
+        "id": "p679",
+        "storageGb": 512,
+        "color": "Xám",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 12800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p677",
+        "storageGb": 512,
+        "color": "Vàng",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 13500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p678",
+        "storageGb": 512,
+        "color": "Vàng",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 13500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p676",
+        "storageGb": 512,
+        "color": "Vàng",
+        "batteryHealth": 99,
+        "cosmeticCondition": "99KENG",
+        "price": 14500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       }
     ]
@@ -3793,16 +3325,256 @@
     "image": "/images/models/iphone-14.svg",
     "variants": [
       {
-        "id": "p498",
-        "storageGb": 256,
-        "color": "Xanh dương",
-        "batteryHealth": 77,
-        "cosmeticCondition": "98.5%",
+        "id": "p674",
+        "storageGb": 128,
+        "color": "Trắng",
+        "batteryHealth": 96,
+        "cosmeticCondition": "KENG",
         "price": 11300000,
         "currency": "VND",
         "stockStatus": "in_stock",
-        "addedAt": "2026-11-14",
-        "updatedAt": "2026-11-14",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "model": "iPhone 11",
+    "line": "iPhone 11",
+    "slug": "iphone-11",
+    "image": "/images/models/iphone-11.png",
+    "variants": [
+      {
+        "id": "p688",
+        "storageGb": 64,
+        "color": "Xanh lá",
+        "batteryHealth": 74,
+        "cosmeticCondition": "99%",
+        "price": 5800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p689",
+        "storageGb": 64,
+        "color": "Tím",
+        "batteryHealth": 75,
+        "cosmeticCondition": "99%",
+        "price": 5800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p687",
+        "storageGb": 64,
+        "color": "Trắng",
+        "batteryHealth": 79,
+        "cosmeticCondition": "99%",
+        "price": 5900000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p686",
+        "storageGb": 64,
+        "color": "Trắng",
+        "batteryHealth": 75,
+        "cosmeticCondition": "99%",
+        "price": 6500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p696",
+        "storageGb": 128,
+        "color": "Đen",
+        "batteryHealth": 70,
+        "cosmeticCondition": "99%",
+        "price": 6200000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p694",
+        "storageGb": 128,
+        "color": "Tím",
+        "batteryHealth": 74,
+        "cosmeticCondition": "99%",
+        "price": 6400000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p691",
+        "storageGb": 128,
+        "color": "Trắng",
+        "batteryHealth": 77,
+        "cosmeticCondition": "99%",
+        "price": 6600000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p693",
+        "storageGb": 128,
+        "color": "Trắng",
+        "batteryHealth": 76,
+        "cosmeticCondition": "99%",
+        "price": 6600000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p695",
+        "storageGb": 128,
+        "color": "Xanh lá",
+        "batteryHealth": 77,
+        "cosmeticCondition": "99%",
+        "price": 6600000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p692",
+        "storageGb": 128,
+        "color": "Trắng",
+        "batteryHealth": 100,
+        "cosmeticCondition": "99%",
+        "price": 7100000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "model": "iPhone 11 Pro",
+    "line": "iPhone 11",
+    "slug": "iphone-11-pro",
+    "image": "/images/models/iphone-11-pro.svg",
+    "variants": [
+      {
+        "id": "p690",
+        "storageGb": 64,
+        "color": "Xanh Rêu",
+        "batteryHealth": 82,
+        "cosmeticCondition": "KENG",
+        "price": 7500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "model": "iPhone XS Max",
+    "line": "iPhone X",
+    "slug": "iphone-xs-max",
+    "image": "/images/models/iphone-xs-max.png",
+    "variants": [
+      {
+        "id": "p700",
+        "storageGb": 256,
+        "color": "Vàng",
+        "batteryHealth": 76,
+        "cosmeticCondition": "99%",
+        "price": 6600000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p698",
+        "storageGb": 256,
+        "color": "Vàng",
+        "batteryHealth": 75,
+        "cosmeticCondition": "99%",
+        "price": 6800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p699",
+        "storageGb": 256,
+        "color": "Vàng",
+        "batteryHealth": 79,
+        "cosmeticCondition": "99%",
+        "price": 6800000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      },
+      {
+        "id": "p697",
+        "storageGb": 256,
+        "color": "Vàng",
+        "batteryHealth": 78,
+        "cosmeticCondition": "99%",
+        "price": 7000000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "model": "iPhone XS",
+    "line": "iPhone X",
+    "slug": "iphone-xs",
+    "image": "/images/models/iphone-xs.svg",
+    "variants": [
+      {
+        "id": "p701",
+        "storageGb": 256,
+        "color": "Bạc",
+        "batteryHealth": 76,
+        "cosmeticCondition": "KENG",
+        "price": 5500000,
+        "currency": "VND",
+        "stockStatus": "in_stock",
+        "addedAt": "2026-12-19",
+        "updatedAt": "2026-12-19",
         "notes": ""
       }
     ]
