@@ -41,7 +41,7 @@
     <div class="container-max mt-10 grid sm:grid-cols-2 gap-6">
       <div class="card p-6">
         <h2 class="font-display font-bold text-charcoal-950">Địa chỉ cửa hàng</h2>
-        <p class="mt-2 text-sm text-charcoal-600"><%= siteConfig.address %></p>
+        <% siteConfig.stores.forEach(function (s) { %><p class="mt-2 text-sm text-charcoal-600"><span class="font-semibold text-charcoal-900"><%= s.name %>:</span> <%= s.address %></p><% }) %>
       </div>
       <div class="card p-6">
         <h2 class="font-display font-bold text-charcoal-950">Giờ mở cửa</h2>
