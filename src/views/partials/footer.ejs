@@ -20,7 +20,7 @@
     <div>
       <h3 class="font-display text-sm font-semibold text-gold-400 uppercase tracking-wider">Liên hệ</h3>
       <ul class="mt-4 space-y-2 text-sm text-cream-50/70">
-        <li><%= siteConfig.address %></li>
+        <% siteConfig.stores.forEach(function (s) { %><li><%= s.name %>: <%= s.address %></li><% }) %>
         <li><%= siteConfig.openingHours %></li>
         <li>Hotline: <a href="tel:<%= siteConfig.contact.hotline.phone %>" class="hover:text-gold-400"><%= siteConfig.contact.hotline.phone %></a></li>
         <li>Zalo: <a href="<%= siteConfig.contact.zalo.url %>" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400"><%= siteConfig.contact.zalo.phone %></a></li>
