@@ -18,9 +18,9 @@ router.get("/", (req, res) => {
   const comparison = getComparison();
 
   res.render("home", {
-    pageTitle: "iPhone cũ zin 100% tại Hà Đông",
+    pageTitle: "iPhone cũ zin 100% tại Hà Đông, Thái Hà",
     metaDescription:
-      "Xóm Táo bán iPhone cũ zin 100% tại 60 Trần Phú, Hà Đông. Giá rõ từng máy, kiểm tra thoải mái cùng thợ độc lập. Máy không zin: tặng máy, đền 10 triệu.",
+      "iPhone cũ zin 100% tại Xóm Táo: 60 Trần Phú, Hà Đông và 44 Thái Hà, Đống Đa. Kiểm tra thoải mái cùng thợ độc lập. Không zin: tặng máy, đền 10 triệu.",
     jsonLd: [localBusinessSchema(getSiteConfig())],
     featured,
     categories,
