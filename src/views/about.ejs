@@ -23,7 +23,7 @@
         <p class="mt-2 text-sm text-charcoal-500">Năm thành lập · <%= new Date().getFullYear() - parseInt(siteConfig.about.founded, 10) %> năm kinh nghiệm</p>
       </div>
       <div class="card p-6 text-center">
-        <p class="text-sm font-semibold text-charcoal-900"><%= siteConfig.address %></p>
+        <% siteConfig.stores.forEach(function (s) { %><p class="text-sm font-semibold text-charcoal-900"><%= s.name %>: <%= s.address %></p><% }) %>
         <p class="mt-2 text-sm text-charcoal-500">Địa chỉ cửa hàng</p>
       </div>
       <div class="card p-6 text-center">
