@@ -30,7 +30,7 @@
     }
   },
   "googleAnalyticsId": "G-Y842KKRNLW",
-  "address": "60 Trần Phú, Hà Đông · Chi nhánh Thái Hà: 44 Thái Hà, Đống Đa, Hà Nội",
+  "address": "CS1: 60 Trần Phú, Hà Đông hoặc CS2: 44 Thái Hà, Đống Đa",
   "openingHours": "9h00 - 22h00 (tất cả các ngày)",
   "about": {
     "founded": "2020",
@@ -44,12 +44,12 @@
   },
   "stores": [
     {
-      "name": "Xóm Táo Trần Phú",
-      "address": "60 Trần Phú, Hà Đông, Hà Nội"
+      "name": "CS1",
+      "address": "60 Trần Phú, Hà Đông"
     },
     {
-      "name": "Xóm Táo chi nhánh Thái Hà",
-      "address": "44 Thái Hà, Đống Đa, Hà Nội"
+      "name": "CS2",
+      "address": "44 Thái Hà, Đống Đa"
     }
   ]
 }
