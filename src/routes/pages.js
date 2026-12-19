@@ -14,17 +14,17 @@ const { localBusinessSchema } = require("../lib/seo");
 
 router.get("/gioi-thieu", (req, res) => {
   res.render("about", {
-    pageTitle: "Giới thiệu cửa hàng iPhone cũ tại Hà Đông",
+    pageTitle: "Giới thiệu cửa hàng iPhone cũ tại Hà Đông, Thái Hà",
     metaDescription:
-      "Xóm Táo thành lập từ 2020, chuyên iPhone cũ zin 100% tại 60 Trần Phú, Hà Đông. Tiêu chí: Uy tín để thành công, minh bạch trong từng giao dịch.",
+      "Xóm Táo thành lập từ 2020, chuyên iPhone cũ zin 100% tại 60 Trần Phú, Hà Đông và chi nhánh 44 Thái Hà, Đống Đa. Tiêu chí: Uy tín để thành công, minh bạch trong từng giao dịch.",
   });
 });
 
 router.get("/lien-he", (req, res) => {
   res.render("contact", {
-    pageTitle: "Liên hệ, địa chỉ 60 Trần Phú, Hà Đông",
+    pageTitle: "Liên hệ, địa chỉ Xóm Táo: 60 Trần Phú và 44 Thái Hà",
     metaDescription:
-      "Địa chỉ Xóm Táo: 60 Trần Phú, Hà Đông, Hà Nội. Mở cửa 9h00 - 22h00 tất cả các ngày. Hotline và Zalo: 0876545888, hoặc nhắn Messenger.",
+      "Xóm Táo: 60 Trần Phú, Hà Đông và chi nhánh 44 Thái Hà, Đống Đa, Hà Nội. Hotline và Zalo: 0876545888, hoặc nhắn Messenger.",
     jsonLd: [localBusinessSchema(getSiteConfig())],
   });
 });
