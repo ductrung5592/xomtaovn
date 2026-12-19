@@ -33,9 +33,9 @@ router.get("/", (req, res) => {
   const name = hasLine ? line : "iPhone";
 
   res.render("catalog", {
-    pageTitle: hasLine ? `${line} cũ, zin 100% tại Hà Đông` : "Bảng giá iPhone cũ zin 100% tại Hà Đông",
-    heading: `${name} cũ zin 100% tại Hà Đông`,
-    metaDescription: `Danh sách ${name} cũ đang có tại Xóm Táo, 60 Trần Phú, Hà Đông. Giá rõ từng máy theo dung lượng, màu, % pin. Kiểm tra thoải mái cùng thợ độc lập.`,
+    pageTitle: hasLine ? `${line} cũ, zin 100% tại Hà Đông, Thái Hà` : "Bảng giá iPhone cũ zin 100% tại Hà Đông, Thái Hà",
+    heading: `${name} cũ zin 100% tại Hà Đông, Thái Hà`,
+    metaDescription: `Danh sách ${name} cũ đang có tại Xóm Táo (60 Trần Phú, Hà Đông và 44 Thái Hà, Đống Đa). Giá rõ từng máy theo dung lượng, màu, % pin. Kiểm tra thoải mái cùng thợ độc lập.`,
     noindex,
     canonicalPath: hasLine ? `/san-pham?line=${encodeURIComponent(line)}` : "/san-pham",
     products: filtered,
@@ -57,12 +57,12 @@ router.get("/:slug", (req, res, next) => {
   const priceRange = getPriceRange(product);
   const inStock = getInStockVariants(product);
   const storages = getGroupStorages(product).map(formatStorage);
-  const metaDescription = `${product.model} cũ zin 100% tại Xóm Táo, 60 Trần Phú, Hà Đông: ${inStock.length} máy có sẵn, giá từ ${priceInMillions(priceRange.min)}. Kiểm tra thoải mái cùng thợ độc lập.`;
+  const metaDescription = `${product.model} cũ zin 100% tại Xóm Táo (Trần Phú, Hà Đông và Thái Hà, Đống Đa): ${inStock.length} máy có sẵn, giá từ ${priceInMillions(priceRange.min)}. Kiểm tra thoải mái cùng thợ độc lập.`;
   const relatedModels = getRealProducts().filter((g) => g.line === product.line && g.slug !== product.slug);
   const siteConfig = getSiteConfig();
 
   res.render("product-detail", {
-    pageTitle: `Giá ${product.model} cũ, zin 100% tại Hà Đông`,
+    pageTitle: `Giá ${product.model} cũ, zin 100% tại Hà Đông, Thái Hà`,
     metaDescription,
     ogImage: product.image,
     jsonLd: [
