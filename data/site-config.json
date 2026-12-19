@@ -30,7 +30,7 @@
     }
   },
   "googleAnalyticsId": "G-Y842KKRNLW",
-  "address": "60 Trần Phú, Hà Đông, Hà Nội",
+  "address": "60 Trần Phú, Hà Đông · Chi nhánh Thái Hà: 44 Thái Hà, Đống Đa, Hà Nội",
   "openingHours": "9h00 - 22h00 (tất cả các ngày)",
   "about": {
     "founded": "2020",
@@ -41,5 +41,15 @@
       "Nếu phát hiện máy không zin, tặng máy và đền bù 10.000.000đ",
       "Đang cập nhật thêm các cam kết khác"
     ]
-  }
+  },
+  "stores": [
+    {
+      "name": "Xóm Táo Trần Phú",
+      "address": "60 Trần Phú, Hà Đông, Hà Nội"
+    },
+    {
+      "name": "Xóm Táo chi nhánh Thái Hà",
+      "address": "44 Thái Hà, Đống Đa, Hà Nội"
+    }
+  ]
 }
