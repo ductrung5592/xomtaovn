@@ -45,11 +45,15 @@
   "stores": [
     {
       "name": "CS1",
-      "address": "60 Trần Phú, Hà Đông"
+      "short": "Trần Phú",
+      "address": "60 Trần Phú, Hà Đông",
+      "phone": "0876545888"
     },
     {
       "name": "CS2",
-      "address": "44 Thái Hà, Đống Đa"
+      "short": "Thái Hà",
+      "address": "44 Thái Hà, Đống Đa",
+      "phone": "0789919192"
     }
   ]
 }
