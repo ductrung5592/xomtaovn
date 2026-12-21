@@ -31,6 +31,24 @@
   rel="stylesheet"
 />
 <link rel="stylesheet" href="/css/styles.css" />
+<style>
+  .sp{position:relative;display:inline-block}
+  .sp>summary{list-style:none;cursor:pointer}
+  .sp>summary::-webkit-details-marker{display:none}
+  .sp-panel{position:absolute;z-index:60;top:100%;left:0;margin-top:.5rem;min-width:16rem;background:#fff;color:#1a1a1a;border-radius:1rem;box-shadow:0 12px 32px rgba(0,0,0,.18);padding:.5rem;text-align:left}
+  .sp-panel.sp-center{left:50%;transform:translateX(-50%)}
+  .sp-panel.sp-side{top:auto;bottom:0;left:auto;right:calc(100% + .75rem);margin-top:0}
+  .sp-title{font-size:.75rem;color:#8a8a8a;padding:.25rem .75rem .375rem}
+  .sp-panel a{display:flex;flex-direction:column;gap:.125rem;padding:.625rem .75rem;border-radius:.75rem;text-decoration:none;color:inherit}
+  .sp-panel a:hover{background:#f6f1e6}
+  .sp-panel b{font-weight:600;font-size:.9rem}
+  .sp-panel span{font-size:.75rem;color:#6b6b6b}
+</style>
+<script>
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('details.sp[open]').forEach(function (d) { if (!d.contains(e.target)) d.removeAttribute('open'); });
+  });
+</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
 <link rel="icon" type="image/png" href="/icon-512.png" sizes="512x512">
@@ -51,7 +69,9 @@
     if (h.indexOf('tel:') === 0) ev = 'lien_he_goi';
     else if (h.indexOf('zalo.me') > -1) ev = 'lien_he_zalo';
     else if (h.indexOf('m.me/') > -1 || h.indexOf('messenger.com') > -1) ev = 'lien_he_messenger';
-    if (ev) gtag('event', ev, { trang: location.pathname, tieu_de: document.title, transport_type: 'beacon' });
+    var coSo = '';
+    <%- JSON.stringify(siteConfig.stores.map(function (s) { return [s.name, s.phone]; })) %>.forEach(function (s) { if (h.indexOf(s[1]) > -1) coSo = s[0]; });
+    if (ev) gtag('event', ev, { trang: location.pathname, tieu_de: document.title, co_so: coSo, transport_type: 'beacon' });
   });
 </script>
 <% } %>
