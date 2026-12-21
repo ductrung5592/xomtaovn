@@ -83,9 +83,9 @@
           </div>
 
           <div class="mt-6 flex flex-wrap gap-3">
-            <a href="<%= siteConfig.contact.zalo.url %>" target="_blank" rel="noopener noreferrer" class="btn-gold">Liên hệ Zalo</a>
+            <%- include("partials/store-picker", { kind: "zalo", label: "Liên hệ Zalo", panelClass: "", summaryClass: "btn-gold", summaryHtml: "Liên hệ Zalo" }) %>
             <a href="<%= siteConfig.contact.messenger.url %>" target="_blank" rel="noopener noreferrer" class="btn-outline">Nhắn Messenger</a>
-            <a href="tel:<%= siteConfig.contact.hotline.phone %>" class="btn-dark">Gọi hotline</a>
+            <%- include("partials/store-picker", { kind: "tel", label: "Gọi hotline", panelClass: "", summaryClass: "btn-dark", summaryHtml: "Gọi hotline" }) %>
           </div>
         </div>
       </div>
