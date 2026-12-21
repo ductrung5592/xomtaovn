@@ -12,9 +12,13 @@
       <div>
         <span class="badge bg-gold-500/15 text-gold-400">Uy tín làm nên Xóm Táo</span>
         <h1 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
-          iPhone cũ zin 100% tại <span class="text-gold-400">Hà Đông &amp; Thái Hà</span>
+          Xóm Táo – <span class="text-gold-400">Tạo niềm tin</span>
         </h1>
-        <p class="mt-4 text-cream-50/70 max-w-lg text-base sm:text-lg"><%= siteConfig.tagline %></p>
+        <ul class="mt-4 space-y-2 text-cream-50/70 max-w-lg text-base sm:text-lg">
+          <% siteConfig.tagline.split(/(?<=\.)\s+/).forEach(function (line) { %>
+          <li class="flex items-start gap-2"><span aria-hidden="true">👍</span><span><%= line %></span></li>
+          <% }) %>
+        </ul>
         <div class="mt-8 flex flex-wrap gap-3">
           <a href="/san-pham" class="btn-gold">Khám phá sản phẩm</a>
           <a href="/gioi-thieu" class="btn-outline">Về chúng tôi</a>
