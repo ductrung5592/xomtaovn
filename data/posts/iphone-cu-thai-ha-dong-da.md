@@ -22,11 +22,11 @@ sources:
     url: "https://support.apple.com/en-us/102658"
 faq:
   - q: "Xóm Táo Thái Hà ở đâu?"
-    a: "Chi nhánh Thái Hà của Xóm Táo ở 44 Thái Hà, Đống Đa, Hà Nội. Cửa hàng Hà Đông vẫn ở 60 Trần Phú. Cả hai dùng chung hotline và Zalo 0876545888."
+    a: "Chi nhánh Thái Hà của Xóm Táo ở 44 Thái Hà, Đống Đa, Hà Nội. Cửa hàng Hà Đông vẫn ở 60 Trần Phú. Hotline/Zalo cửa hàng Hà Đông: 0876545888, chi nhánh Thái Hà: 0789919192."
   - q: "Mua ở chi nhánh Thái Hà có cùng cam kết với cửa hàng Hà Đông không?"
     a: "Có. Cả hai cửa hàng cùng bán theo một chuẩn: chỉ bán máy zin, giá công khai từng máy trên web, cho khách mang máy đi kiểm tra ở thợ khác, và nếu máy không zin thì tặng máy kèm đền bù 10.000.000đ."
   - q: "Máy trên web có sẵn ở chi nhánh Thái Hà không?"
-    a: "Hàng ra vào hằng ngày nên anh chị nhắn Zalo 0876545888 trước khi ghé để giữ máy và biết máy đang ở cửa hàng nào. Nhân viên sẽ báo lại ngay."
+    a: "Hàng ra vào hằng ngày nên anh chị nhắn Zalo trước khi ghé (Hà Đông 0876545888, Thái Hà 0789919192) để giữ máy và biết máy đang ở cửa hàng nào. Nhân viên sẽ báo lại ngay."
 ---
 
 Đang tìm **iPhone cũ ở Thái Hà, Đống Đa** mà sợ mua phải máy dựng? Xóm Táo đã có **chi nhánh Thái Hà tại 44 Thái Hà, Đống Đa**, cùng một nhà với cửa hàng 60 Trần Phú, Hà Đông, nơi đang có 4,9 sao từ 177 đánh giá trên Google Maps (số liệu ngày 23/11/2026). Cùng một cách bán: chỉ máy zin, giá công khai từng máy, khách được mang máy đi kiểm tra ở thợ khác.
@@ -35,7 +35,7 @@ Khách ở Đống Đa, Ba Đình, Cầu Giấy, Thanh Xuân giờ không phải
 
 ## Xóm Táo chi nhánh Thái Hà là ai?
 
-Không phải một thương hiệu mới hay cửa hàng "mượn tên". Chi nhánh 44 Thái Hà là **cùng một Xóm Táo** với cửa hàng 60 Trần Phú, Hà Đông, cùng hotline, cùng web, cùng cách bán. Mục đích của chi nhánh rất đơn giản: khách ở phía trong thành phố **đi ít đường hơn mà vẫn mua theo đúng chuẩn của Xóm Táo**.
+Không phải một thương hiệu mới hay cửa hàng "mượn tên". Chi nhánh 44 Thái Hà là **cùng một Xóm Táo** với cửa hàng 60 Trần Phú, Hà Đông, cùng web, cùng cam kết, cùng cách bán. Mục đích của chi nhánh rất đơn giản: khách ở phía trong thành phố **đi ít đường hơn mà vẫn mua theo đúng chuẩn của Xóm Táo**.
 
 ## Uy tín ở Hà Đông, giờ có ở Thái Hà
 
@@ -85,7 +85,7 @@ Nhiều máy ở Xóm Táo là bản eSIM. Anh chị không cần lo chuyện n�
 ## Ghé Xóm Táo chi nhánh Thái Hà thế nào cho nhanh?
 
 1. Chọn máy trên [trang sản phẩm](/san-pham), ghi lại dung lượng, màu, giá.
-2. **Nhắn Zalo 0876545888 trước khi ghé** để giữ máy và hỏi máy đang ở cửa hàng nào, vì hàng thay đổi hằng ngày.
+2. **Nhắn Zalo trước khi ghé** (Hà Đông 0876545888, Thái Hà 0789919192) để giữ máy và hỏi máy đang ở cửa hàng nào, vì hàng thay đổi hằng ngày.
 3. Ghé **44 Thái Hà, Đống Đa** hoặc **60 Trần Phú, Hà Đông**, nơi nào tiện đường hơn. [Xem địa chỉ và cách liên hệ](/lien-he).
 
 Cứ mang theo SIM của anh chị và rủ thêm thợ quen nếu có. Xóm Táo không ngại, càng soi kỹ càng tốt.
