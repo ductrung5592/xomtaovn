@@ -23,8 +23,15 @@
         <p class="mt-2 text-sm text-charcoal-500">Năm thành lập · <%= new Date().getFullYear() - parseInt(siteConfig.about.founded, 10) %> năm kinh nghiệm</p>
       </div>
       <div class="card p-6 text-center">
-        <% siteConfig.stores.forEach(function (s) { %><p class="text-sm font-semibold text-charcoal-900"><%= s.name %>: <%= s.address %></p><% }) %>
-        <p class="mt-2 text-sm text-charcoal-500">Địa chỉ cửa hàng</p>
+        <div class="space-y-4">
+          <% siteConfig.stores.forEach(function (s) { %>
+          <div>
+            <p class="text-sm font-semibold text-charcoal-900"><%= s.name %>: <%= s.address %></p>
+            <p class="mt-1 text-sm text-charcoal-600">Hotline/Zalo: <a href="tel:<%= s.phone %>" class="font-semibold text-gold-600"><%= s.phone %></a></p>
+          </div>
+          <% }) %>
+        </div>
+        <p class="mt-4 text-sm text-charcoal-500">Địa chỉ &amp; liên hệ</p>
       </div>
       <div class="card p-6 text-center">
         <p class="text-sm font-semibold text-charcoal-900"><%= siteConfig.openingHours %></p>
