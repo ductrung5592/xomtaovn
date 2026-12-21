@@ -2,7 +2,7 @@
 <details class="sp">
   <summary class="<%= summaryClass %>" aria-label="<%= label %>"><%- summaryHtml %></summary>
   <div class="sp-panel <%= typeof panelClass !== "undefined" ? panelClass : "" %>">
-    <p class="sp-title"><%= kind === "zalo" ? "Nhắn Zalo cơ sở nào?" : "Gọi cơ sở nào?" %></p>
+    <p class="sp-title">Mời anh/chị chọn cơ sở gần nhất</p>
     <% siteConfig.stores.forEach(function (s) { %>
     <a href="<%= kind === "zalo" ? "https://zalo.me/" + s.phone : "tel:" + s.phone %>"<% if (kind === "zalo") { %> target="_blank" rel="noopener noreferrer"<% } %>>
       <b><%= s.name %> · <%= s.short %></b>
