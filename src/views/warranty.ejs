@@ -72,8 +72,8 @@
     <div class="container-max max-w-4xl text-center">
       <p class="text-charcoal-700">Còn thắc mắc về chính sách? Liên hệ trực tiếp để được tư vấn.</p>
       <div class="mt-5 flex flex-wrap justify-center gap-3">
-        <a href="<%= siteConfig.contact.zalo.url %>" target="_blank" rel="noopener noreferrer" class="btn-gold">Liên hệ Zalo</a>
-        <a href="tel:<%= siteConfig.contact.hotline.phone %>" class="btn-dark">Gọi hotline <%= siteConfig.contact.hotline.phone %></a>
+        <%- include("partials/store-picker", { kind: "zalo", label: "Liên hệ Zalo", panelClass: "sp-center", summaryClass: "btn-gold", summaryHtml: "Liên hệ Zalo" }) %>
+        <%- include("partials/store-picker", { kind: "tel", label: "Gọi hotline", panelClass: "sp-center", summaryClass: "btn-dark", summaryHtml: "Gọi hotline" }) %>
       </div>
     </div>
   </section>
