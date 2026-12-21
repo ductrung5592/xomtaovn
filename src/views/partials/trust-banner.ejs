@@ -4,9 +4,12 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5" aria-hidden="true"><path fill-rule="evenodd" d="M10 1a.75.75 0 01.671.415l1.923 3.897 4.3.625a.75.75 0 01.416 1.279l-3.111 3.032.734 4.284a.75.75 0 01-1.088.79L10 13.347l-3.845 2.022a.75.75 0 01-1.088-.79l.734-4.284L2.69 7.216a.75.75 0 01.416-1.279l4.3-.625L9.329 1.415A.75.75 0 0110 1z" clip-rule="evenodd" /></svg>
       Cam kết Xóm Táo
     </span>
-    <h2 class="mt-5 font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold max-w-3xl mx-auto leading-tight">
-      <%= siteConfig.slogan %>
-    </h2>
+    <h2 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap"><%= siteConfig.slogan %></h2>
+    <ul class="mt-6 inline-block text-left space-y-4 max-w-3xl font-display text-2xl sm:text-3xl font-extrabold leading-tight">
+      <% siteConfig.sloganLines.forEach(function (line) { %>
+      <li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-7 w-7 shrink-0 mt-0.5 text-green-500" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.03-9.28a.75.75 0 00-1.06-1.06L9 10.63 7.03 8.66a.75.75 0 00-1.06 1.06l2.5 2.5a.75.75 0 001.06 0l4.5-4.5z" clip-rule="evenodd" /></svg><span><%= line %></span></li>
+      <% }) %>
+    </ul>
     <div class="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto text-left">
       <% siteConfig.about.commitments.forEach(function(item) { %>
         <div class="rounded-2xl border border-white/10 p-5">
